@@ -6,9 +6,9 @@
 2. Created and linked **`GPO-FS-Drive-Mappings`** under `ServerLab.local/AvaTech/Departments` and configured `User Configuration > Preferences > Windows Settings > Drive Maps` with `Action: Replace` pointing to `\\FS\...`.
 3. Configured **Item-Level Targeting** on departmental drive items so users only receive drives matching their security group membership.
 
-![GPO Link Status in Group Policy Management](screenshots/02-gpmc-gpo-links.png)
+![GPO Link Status in Group Policy Management](../screenshots/02-gpmc-gpo-links.png)
 
-![GPO Drive Maps Configuration for FS](screenshots/03-gpo-drive-maps-settings.png)
+![GPO Drive Maps Configuration for FS](../screenshots/03-gpo-drive-maps-settings.png)
 
 ## 2. Client Verification & `gpresult /h` Analysis
 
@@ -22,9 +22,9 @@ On Windows 10 clients:
 * Verified connectivity and share visibility with `ping FS`, `net view \\FS`, and **This PC > Network locations**.
 * Exported and inspected RSoP reports using `gpresult /h` (for example, `SERVERLAB\A.Mohammadi` and `SERVERLAB\R.rezaei`), then transferred reports and screenshots to the physical host via VMware Workstation **Shared Folders**.
 
-![Mapped Network Drives on Windows 10 Client](screenshots/04-client-mapped-drives.png)
+![Mapped Network Drives on Windows 10 Client](../screenshots/04-client-mapped-drives.png)
 
-![Client gpresult RSoP Report Verification](screenshots/06-client-gpresult-report.png)
+![Client gpresult RSoP Report Verification](../screenshots/06-client-gpresult-report.png)
 
 ## 3. Key Troubleshooting Findings
 
